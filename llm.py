@@ -215,7 +215,7 @@ def agent_query(user_input, max_turns=20):
     user_input : str
       The initial query or prompt from the user.
     max_turns : int, optional
-      Maximum number of back-and-forth interactions allowed (default is 15).
+      Maximum number of back-and-forth interactions allowed (default is 20).
     Returns:
     --------
     str or None
@@ -315,7 +315,7 @@ known_actions = {
 
 if __name__ == "__main__":
 
-    advanced_user_prompt = """Conduct a detailed analysis of potential stock investments as of March 2025, considering recent improvements in AI agents and thier impact on key econimic indicators. Focus on the following aspects:
+    advanced_user_prompt = """Conduct a detailed analysis of potential stock investments as of March 2025, considering recent improvements in AI agents and their impact on key economic indicators. Focus on the following aspects:
 
     1. **Research Methodology:**
       - Utilize web search tools to identify best practices for conducting thorough company analysis.
